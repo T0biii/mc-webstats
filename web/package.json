@@ -10,7 +10,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@fastify/static": "^10.1.6",
+    "@fastify/static": "^11.0.0",
     "@fontsource/press-start-2p": "^5.3.1",
     "@fontsource/vt323": "^5.3.1",
     "fastify": "^5.12.10",
